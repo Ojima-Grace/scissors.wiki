@@ -2,7 +2,7 @@
 
 ### Welcome to the Scissors API documentation! This API allows users to shorten long URLs, manage their shortened links, view click counts and analytics, and generate QR codes for the shortened URLs. Before using the API, users need to authenticate and obtain an access token.
 
-**# Authentication**
+Authentication
 
 To access the API, users need to go through the authentication process. Here's how you can get started:
 
